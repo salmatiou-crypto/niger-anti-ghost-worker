@@ -1,0 +1,24 @@
+{
+  "name": "Niger State Anti-Ghost Worker Platform",
+  "short_name": "Anti-Ghost Worker",
+  "description": "A civil service transparency and HR management platform for Niger State.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F172A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Seal_of_Niger_State.png/192px-Seal_of_Niger_State.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Seal_of_Niger_State.png/512px-Seal_of_Niger_State.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

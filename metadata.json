@@ -1,0 +1,8 @@
+{
+  "name": "Niger State Anti-Ghost Worker Platform",
+  "description": "A civil service transparency and HR management platform for Niger State, featuring ghost worker detection, attendance tracking, and executive intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
